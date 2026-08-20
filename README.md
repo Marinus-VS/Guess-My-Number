@@ -2,8 +2,6 @@
 
 A simple, fun browser game where you try to guess a randomly generated number between 1 and 20 — the fewer guesses you use, the higher your score!
 
-![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-yellow) ![HTML5](https://img.shields.io/badge/HTML-5-orange) ![CSS3](https://img.shields.io/badge/CSS-3-blue)
-
 ## 🎮 How to Play
 
 1. A secret number between **1** and **20** is generated when the page loads.
@@ -16,10 +14,6 @@ A simple, fun browser game where you try to guess a randomly generated number be
 5. If your score hits **0** before guessing correctly, you lose 💥
 6. Click **Again!** to reset and play another round.
 7. Beat your **highscore** by guessing correctly with the highest score remaining!
-
-## 🚀 Live Demo
-
-Play it here: *(add your GitHub Pages link once deployed, e.g. `https://yourusername.github.io/Guess-My-Number/`)*
 
 ## 🛠️ Built With
 
@@ -47,12 +41,8 @@ Guess-My-Number/
 
 ## 📸 Preview
 
-*(Optional: add a screenshot of the game here)*
+<img width="1920" height="945" alt="image" src="https://github.com/user-attachments/assets/db0b6ba8-fc5f-470f-9394-9328cb89cead" />
 
 ## 📄 License
-
-This project is open source. Feel free to use and modify it.
-
----
 
 Made as part of [The Complete JavaScript Course](https://www.udemy.com/course/the-complete-javascript-course/) by Jonas Schmedtmann.
